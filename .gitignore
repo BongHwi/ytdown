@@ -1,11 +1,32 @@
-.venv/
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Test, lint, and coverage output
 .pytest_cache/
 .ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build and packaging output
 build/
 dist/
-*.egg-info/
-.DS_Store
-.superpowers/
+*.spec
 
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local environment and Codex workspace artifacts
+.env
+.env.*
+.superpowers/

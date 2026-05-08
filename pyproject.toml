@@ -20,6 +20,10 @@ dev = [
 gui = [
     "PySide6>=6.6",
 ]
+windows = [
+    "PyInstaller>=6.0",
+    "PySide6>=6.6",
+]
 
 [project.scripts]
 ytdown = "ytdown.cli:main"

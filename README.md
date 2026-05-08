@@ -10,6 +10,7 @@ Local YouTube downloader with a robust command-line interface and a focused PySi
 - Uses the system `ffmpeg` for MP4 merging and audio conversion.
 - Provides both a CLI and a PySide6 GUI.
 - Can install a local macOS `.app` wrapper so Spotlight can launch it.
+- Can build a portable Windows `ytdown.exe`.
 
 ## Requirements
 
@@ -40,6 +41,12 @@ GUI only extra:
 
 ```bash
 python -m pip install -e ".[gui]"
+```
+
+Windows one-file executable build extra:
+
+```bash
+python -m pip install -e ".[windows]"
 ```
 
 ## CLI usage
@@ -120,6 +127,23 @@ open -a ytdown
 ```
 
 This wrapper is intended for local use. It embeds the current project path and Python interpreter path, so reinstall it after moving the repo or changing Python environments.
+
+## Windows portable exe
+
+On Windows, install the build extra and run:
+
+```powershell
+py -3.12 -m pip install -e ".[windows]"
+py -3.12 scripts\build_windows_exe.py
+```
+
+The output is:
+
+```text
+dist\windows\ytdown.exe
+```
+
+This is a portable GUI executable, not an installer. Move or run that single `.exe` directly. `ffmpeg` still needs to be installed separately and available on `PATH`.
 
 ## Limitations
 
